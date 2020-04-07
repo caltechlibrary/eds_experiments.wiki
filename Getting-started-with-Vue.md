@@ -1,1 +1,3 @@
-foo
+Here are some suggestions for how to learn Vue.  Note that I (MH) am the type of person who learns by reading and never wants to see video tutorials, so if you are the kind of person who prefers video tutorials, this may not be helpful.  But if you learn by reading, like me, then this might help!
+
+1. Start with the [Vue Guide on vuejs.com](https://vuejs.org/v2/guide/)
