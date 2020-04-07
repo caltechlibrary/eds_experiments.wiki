@@ -2,3 +2,4 @@ Here are some suggestions for how to learn Vue.  Note that I (MH) am the type of
 
 1. Start with the [Vue Guide on vuejs.com](https://vuejs.org/v2/guide/) and create the sample programs they describe.
 2. Study the complete weather dashboard application described at https://www.smashingmagazine.com/2019/02/interactive-weather-dashboard-api-vue-js/
+3. Look at the list of available Vue components at https://github.com/vuejs/awesome-vue
